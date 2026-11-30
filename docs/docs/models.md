@@ -54,10 +54,11 @@ Models RVs as well as Gaia epoch astrometry simultaneously, with shared
 Keplerians. See [Baycroft, Faria & Delisle (2026)](https://scixplorer.org/abs/2026A%26A...714A.288B){:target="_blank"}.
 <br><br>
 
-![TRANSITmodel](../assets/models/TRANSITmodel_icon.svg){ align=left width="96" }
+![TRANSITmodel](/assets/models/TRANSITmodel_icon.svg){ align=left width="96" }
 <!--  -->
-TRANSITmodel  
-:construction: coming soon! :construction:
+[TRANSITmodel][kima.TRANSITmodel]  
+Models transit photometry with a simple quadratic limb-darkening law.  
+Still somewhat experimental; use with care.
 <br>
 
 
