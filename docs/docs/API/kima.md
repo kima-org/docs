@@ -8,16 +8,16 @@ hide:
 
 ### Data
 
-Most analyses will start by using the [`RVData`][kima.Data.RVData] class to load
+Most analyses will start by using the [`RVdata`][kima.Data.RVdata] class to load
 data from a set of files or arrays. Gaia epoch astrometry can also be read with
 the [`GAIAdata`][kima.Data.GAIAdata] class.
 
 #### Example:
 
 ```py
-from kima import RVData
+from kima import RVdata
 
-data = RVData('filename.txt', skip=1) #(1)!
+data = RVdata('filename.txt', skip=1) #(1)!
 
 data.plot() #(2)!
 ```
@@ -26,9 +26,9 @@ data.plot() #(2)!
 2. A very simple plot of the dataset.
 
 
-??? example "`kima.RVData` API"
+??? example "`kima.RVdata` API"
 
-    ::: kima.Data.RVData
+    ::: kima.Data.RVdata
         handler: python
         options:
           filters:
