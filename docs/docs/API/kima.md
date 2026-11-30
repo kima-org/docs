@@ -121,6 +121,7 @@ model = RVmodel(fix=False, npmax=2, data=data)
     ::: kima.TRANSITmodel
         options:
           filters:
+            - "!TRANSITConditionalPrior"
             - "!__"
 
 
