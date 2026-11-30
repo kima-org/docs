@@ -174,9 +174,9 @@ We will analyse these data with **kima** with a very simple model containing up
 to three Keplerians, assuming all the default priors:
 
 ```python
-from kima import RVData, RVmodel
+from kima import RVdata, RVmodel
 
-data = RVData(...)
+data = RVdata(...)
 
 model = RVmodel(fix=False, npmax=3, data=data)
 ```
