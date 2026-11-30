@@ -6,7 +6,7 @@ title: pykima API
 
 **kima** itself is written in C++, to leverage the increased performance. The
 Python bindings created with [nanobind](https://github.com/wjakob/nanobind)
-expose most of the functionality of the data ([RVData][kima.Data.RVData]) and
+expose most of the functionality of the data ([RVdata][kima.Data.RVdata]) and
 model classes (e.g. [RVmodel][kima.RVmodel], [GPmodel][kima.GPmodel], etc.), as
 well as the sampler ([kima.run][kima.Sampler.run]).
 
