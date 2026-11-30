@@ -4,10 +4,10 @@
 or Python arrays. The different data classes have some useful attributes and
 methods.
 
-## Radial velocity time series (`RVData`)
+## Radial velocity time series (`RVdata`)
 
 The simplest dataset is a time series of radial velocity measurements from one
-single instrument. The `RVData` class is used to load these data from a file,
+single instrument. The `RVdata` class is used to load these data from a file,
 which must contain _at least_ three columns:
 
 ```title="data.txt"
@@ -18,9 +18,9 @@ time   RV   RVerror
 and can be loaded as 
 
 ```python
-from kima import RVData
+from kima import RVdata
 
-data = RVData('data.txt', skip=1)
+data = RVdata('data.txt', skip=1)
 ```
 
 The columns in the file can be space (` ␣ `), TAB (` ⇥ `), or comma (` , `) separated.
@@ -56,24 +56,24 @@ filenames:
 
 
 ```python
-data = RVData(['data_inst1.txt', 'data_inst2.txt'], skip=1)
+data = RVdata(['data_inst1.txt', 'data_inst2.txt'], skip=1)
 ```
 
 ### Useful methods
 
-A few methods of the `RVData` class can be useful, e.g., when setting priors:
+A few methods of the `RVdata` class can be useful, e.g., when setting priors:
 
 ```python
 data.get_timespan()
 data.get_RV_span()
 ```
 
-The full documentation is available [here][kima.Data.RVData].
+The full documentation is available [here][kima.Data.RVdata].
 
 
 ### Quick plot
 
-The `RVData` class has a `plot` method that allows you to quickly check the
+The `RVdata` class has a `plot` method that allows you to quickly check the
 data:
 
 ```python
@@ -89,7 +89,7 @@ data.plot() #(1)!
 
 Sometimes it's useful to use activity indicators simultaneous to the RVs. These
 can be considered as basis vectors for decorrelation or for joint GP fits, for
-example. The `RVData` class can also load these data if they are stored in the
+example. The `RVdata` class can also load these data if they are stored in the
 subsequent columns of a file:
 
 ```title="data_with_indicators.txt"
@@ -100,10 +100,10 @@ time   RV   RVerror   ind1    ind2
 which can be loaded as 
 
 ```python
-data = RVData('data.txt', skip=1, indicators=['ind1', 'ind2'])
+data = RVdata('data.txt', skip=1, indicators=['ind1', 'ind2'])
 ```
 
-The data is stored in the `actind` (read-only) attribute of the `RVData` object,
+The data is stored in the `actind` (read-only) attribute of the `RVdata` object,
 which appears as a list of lists. 
 
 !!! note
@@ -111,14 +111,14 @@ which appears as a list of lists.
     string as the indicator name:
 
     ```python
-    data = RVData('data.txt', skip=1, indicators=['', 'ind2'])
+    data = RVdata('data.txt', skip=1, indicators=['', 'ind2'])
     ```
 
 Provided the indicators were loaded, the
 [RVmodel.indicator_correlations][kima.RVmodel.RVmodel.indicator_correlations]
 option can be used to model linear correlations. On the other hand, some models,
 like the [RVFWHMmodel][kima.RVFWHMmodel] for example, assume that the provided
-`RVData` object has two activity indicators corresponding to the FWHM and its
+`RVdata` object has two activity indicators corresponding to the FWHM and its
 uncertainty.
 
 ## Gaia astrometric time series (`GAIAdata`)
