@@ -9,9 +9,9 @@ To get started, read in a [dataset](/docs/data) and choose one of the available
 
 ```python
 import kima
-from kima import RVData, RVmodel
+from kima import RVdata, RVmodel
 
-data = RVData('my_dataset')
+data = RVdata('my_dataset')
 
 model = RVmodel(fix=True, npmax=1, data=data)
 ```
