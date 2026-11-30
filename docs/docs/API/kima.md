@@ -116,6 +116,13 @@ model = RVmodel(fix=False, npmax=2, data=data)
             - "!RVGAIAConditionalPrior"
             - "!__"
 
+??? warning "EXPERIMENTAL: `kima.TRANSITmodel` API"
+
+    ::: kima.TRANSITmodel
+        options:
+          filters:
+            - "!__"
+
 
 
 The `model.conditional` object contained in each model can be used to define the
