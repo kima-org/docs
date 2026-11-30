@@ -389,6 +389,13 @@ parameters. If we don't explicitly set the priors, default ones will be used and
 the model will run. But sometimes we will want to set custom priors for some
 parameters.
 
+!!! tip "units"
+
+    Unless otherwise specified, all parameters and quantities related to time 
+    are **in days** and all parameters and quantities related to radial 
+    velocity are **in m/s**.
+
+
 To change specific priors, we just need to re-assign some attributes of the
 models, using the probability distributions defined in [kima.distributions][].
 Admittedly, some of these attributes might have rather undescriptive names, but
