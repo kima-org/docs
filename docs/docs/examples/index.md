@@ -39,6 +39,10 @@ Two stars, one planet, zero stability guarantees.
 A gravitaional plot twist!
 { .card }
 
+:fontawesome-solid-chart-line:{ .lg .top } &nbsp; trend  
+So simple it's not yet done... :warning:
+{ .card }
+
 <!-- > :fontawesome-brands-internet-explorer: __Internet Explorer__ ... huh? -->
 
 </div>

@@ -16,8 +16,19 @@ template: home.html
         justify-content: center;
         text-align: center;
     }
-    .hero img {
+    .hero .circle-image {
+        display: block;
         width: 306px;
+    }
+
+    .santa-hat {
+        position: absolute;
+        width: 160px;
+        top: 9%;
+        right: 51%;
+        transform: scaleX(-1) rotate(25deg);
+        transform-origin: bottom center;
+        pointer-events: none;
     }
 
     .cta-buttons {
@@ -29,6 +40,7 @@ template: home.html
     <div class="col-lg-4 col-md-6 text-center">
         <div id="element">
           <img src="assets/logo_transparent.png" alt="kima" class="circle-image" />
+          <img src="assets/santa-hat.png" class="santa-hat" alt="" />
         </div>
         <!--  -->
         <p class="text-muted wow animated slideInUp" data-wow-delay=".15s">
