@@ -16,6 +16,13 @@ template: home.html
         justify-content: center;
         text-align: center;
     }
+
+    .kima-logo {
+        position: relative;
+        display: inline-block;
+        width: 100%;
+    }
+
     .hero .circle-image {
         display: block;
         width: 306px;
@@ -24,8 +31,8 @@ template: home.html
     .santa-hat {
         position: absolute;
         width: 160px;
-        top: 9%;
-        right: 51%;
+        top: -10px;
+        right: 160px;
         transform: scaleX(-1) rotate(25deg);
         transform-origin: bottom center;
         pointer-events: none;
@@ -38,7 +45,7 @@ template: home.html
 
 <div class="hero">
     <div class="col-lg-4 col-md-6 text-center">
-        <div id="element">
+        <div id="element" class="kima-logo">
           <img src="assets/logo_transparent.png" alt="kima" class="circle-image" />
           <img src="assets/santa-hat.png" class="santa-hat" alt="" />
         </div>
