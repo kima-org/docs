@@ -82,7 +82,6 @@ nav:
 
 plugins:
   - search
-  - mkdocs-jupyter
   - include-markdown
   - mkdocstrings:
       handlers:
