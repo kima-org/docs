@@ -1,5 +1,10 @@
 kima
 # kima @ git+https://github.com/kima-org/kima@main
+
+nbconvert
+jupytext
+ipykernel
+
 zensical
 mkdocstrings[python]
 
